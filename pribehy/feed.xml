@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>ReviTales – Příběhy</title>
+  <link>https://revitales.cz/pribehy/</link>
+  <atom:link href="https://revitales.cz/pribehy/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Příběhy ReviTales: jak z kůrovcových holin a vyčerpaných polí vzniká jedlý les s tůněmi a mokřady. Návody, zkušenosti a deník z našich sedmi míst na Vysočině.</description>
+  <language>cs</language>
+  <item>
+    <title>Co s kůrovcovou holinou? Jedlý les místo nové monokultury</title>
+    <link>https://revitales.cz/pribehy/co-s-kurovcovou-holinou.html</link>
+    <guid>https://revitales.cz/pribehy/co-s-kurovcovou-holinou.html</guid>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Holiny</category>
+    <description>Kůrovec po sobě nechal tisíce hektarů holin. Co se na holině děje, co říká lesní zákon, jaké jsou možnosti obnovy a proč na našich holinách zakládáme pestrý jedlý les s tůněmi.</description>
+  </item>
+  <item>
+    <title>Jak založit jedlý les: sedm pater, první roky a chyby, kterým se vyhnout</title>
+    <link>https://revitales.cz/pribehy/jak-zalozit-jedly-les.html</link>
+    <guid>https://revitales.cz/pribehy/jak-zalozit-jedly-les.html</guid>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Jedlý les</category>
+    <description>Jedlý les (lesní zahrada) napodobuje okraj přirozeného lesa – jen většina rostlin v něm plodí. Jak ho navrhnout, co sázet v podmínkách Vysočiny a jak postupovat v prvních letech.</description>
+  </item>
+  <item>
+    <title>Tůně a mokřady: jak vrátit vodu do krajiny</title>
+    <link>https://revitales.cz/pribehy/tune-a-mokrady.html</link>
+    <guid>https://revitales.cz/pribehy/tune-a-mokrady.html</guid>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Voda</category>
+    <description>Proč voda z české krajiny mizí, co je tůň a proč je lepší než rybník, jak tůň navrhnout a vykopat, co si ohlídat s úřady a jaké jsou možnosti dotací.</description>
+  </item>
+  <item>
+    <title>Živá půda: jak vzkřísit pole utužené technikou a vyčerpané chemií</title>
+    <link>https://revitales.cz/pribehy/ziva-puda.html</link>
+    <guid>https://revitales.cz/pribehy/ziva-puda.html</guid>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Půda a kompost</category>
+    <description>Zdravá půda je živý organismus, který drží vodu a živí rostliny. Jak poznat utuženou a vyčerpanou půdu, jak udělat rýčovou zkoušku a jak půdu léčit kořeny, kompostem a mulčem.</description>
+  </item>
+  <item>
+    <title>Oskeruše a staré odrůdy: proč zachraňujeme genofond</title>
+    <link>https://revitales.cz/pribehy/oskeruse-a-genofond.html</link>
+    <guid>https://revitales.cz/pribehy/oskeruse-a-genofond.html</guid>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Genofond</category>
+    <description>Staré a krajové odrůdy ovoce mizí spolu se starými sady. Proč na nich záleží, co je oskeruše – zapomenutý ovocný strom Evropy – a jak genofond udržujeme roubováním a řízkováním.</description>
+  </item>
+</channel>
+</rss>

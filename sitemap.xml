@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://revitales.cz/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/"/>
@@ -32,5 +32,29 @@
     <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/stanovy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/statutes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/stanovy.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/co-s-kurovcovou-holinou.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/jak-zalozit-jedly-les.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/tune-a-mokrady.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/ziva-puda.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/oskeruse-a-genofond.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
 </urlset>
