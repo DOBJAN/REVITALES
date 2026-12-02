@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>ReviTales – Stories</title>
+  <link>https://revitales.cz/en/stories/</link>
+  <atom:link href="https://revitales.cz/en/stories/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>ReviTales stories: how bark beetle clearcuts and exhausted fields become an edible forest with ponds and wetlands. Practical guides, experience and a diary from our seven sites in Czechia.</description>
+  <language>en-gb</language>
+  <item>
+    <title>What to do with a bark beetle clearcut? An edible forest instead of another monoculture</title>
+    <link>https://revitales.cz/en/stories/bark-beetle-clearcut.html</link>
+    <guid>https://revitales.cz/en/stories/bark-beetle-clearcut.html</guid>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Clearcuts</category>
+    <description>Bark beetles have left behind thousands of hectares of clearcuts in Central Europe. What happens on a clearcut, what Czech forest law requires, the options for restoring it – and why we are turning ours into a diverse edible forest with ponds.</description>
+  </item>
+  <item>
+    <title>How to start a food forest: seven layers, the first years and the mistakes to avoid</title>
+    <link>https://revitales.cz/en/stories/how-to-start-a-food-forest.html</link>
+    <guid>https://revitales.cz/en/stories/how-to-start-a-food-forest.html</guid>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Food forest</category>
+    <description>A food forest (forest garden) mimics the edge of a natural woodland – except that most of its plants feed you. How to design one, what to plant in a cool Central European upland climate, and how to approach the first years.</description>
+  </item>
+  <item>
+    <title>Ponds and wetlands: how to bring water back to the landscape</title>
+    <link>https://revitales.cz/en/stories/ponds-and-wetlands.html</link>
+    <guid>https://revitales.cz/en/stories/ponds-and-wetlands.html</guid>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Water</category>
+    <description>Why water is disappearing from the Central European landscape, what a wildlife pond is and why it beats a fish pond, how to design and dig one, and what to check with the authorities – including grants available in Czechia.</description>
+  </item>
+  <item>
+    <title>Living soil: how to revive fields compacted by machinery and exhausted by chemicals</title>
+    <link>https://revitales.cz/en/stories/living-soil.html</link>
+    <guid>https://revitales.cz/en/stories/living-soil.html</guid>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Soil &amp; compost</category>
+    <description>Healthy soil is a living organism that holds water and feeds plants. How to recognise compacted, exhausted soil, how to do a spade test, and how to heal soil with roots, compost and mulch.</description>
+  </item>
+  <item>
+    <title>The service tree and heritage varieties: why we are saving the gene pool</title>
+    <link>https://revitales.cz/en/stories/service-tree-and-heritage-varieties.html</link>
+    <guid>https://revitales.cz/en/stories/service-tree-and-heritage-varieties.html</guid>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate>
+    <category>Genetic diversity</category>
+    <description>Old and local fruit varieties are disappearing along with traditional orchards. Why they matter, what the service tree – Europe&#x27;s forgotten fruit tree – is, and how we preserve genetic diversity by grafting and taking cuttings.</description>
+  </item>
+</channel>
+</rss>

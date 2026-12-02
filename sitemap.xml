@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://revitales.cz/en/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/"/>
@@ -35,26 +35,86 @@
   </url>
   <url>
     <loc>https://revitales.cz/pribehy/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/stories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/stories/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/stories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/"/>
   </url>
   <url>
     <loc>https://revitales.cz/pribehy/co-s-kurovcovou-holinou.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/co-s-kurovcovou-holinou.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/stories/bark-beetle-clearcut.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/co-s-kurovcovou-holinou.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/stories/bark-beetle-clearcut.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/co-s-kurovcovou-holinou.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/stories/bark-beetle-clearcut.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/co-s-kurovcovou-holinou.html"/>
   </url>
   <url>
     <loc>https://revitales.cz/pribehy/jak-zalozit-jedly-les.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/jak-zalozit-jedly-les.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/stories/how-to-start-a-food-forest.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/jak-zalozit-jedly-les.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/stories/how-to-start-a-food-forest.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/jak-zalozit-jedly-les.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/stories/how-to-start-a-food-forest.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/jak-zalozit-jedly-les.html"/>
   </url>
   <url>
     <loc>https://revitales.cz/pribehy/tune-a-mokrady.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/tune-a-mokrady.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/stories/ponds-and-wetlands.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/tune-a-mokrady.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/stories/ponds-and-wetlands.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/tune-a-mokrady.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/stories/ponds-and-wetlands.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/tune-a-mokrady.html"/>
   </url>
   <url>
     <loc>https://revitales.cz/pribehy/ziva-puda.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/ziva-puda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/stories/living-soil.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/ziva-puda.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/stories/living-soil.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/ziva-puda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/stories/living-soil.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/ziva-puda.html"/>
   </url>
   <url>
     <loc>https://revitales.cz/pribehy/oskeruse-a-genofond.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/oskeruse-a-genofond.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/stories/service-tree-and-heritage-varieties.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/oskeruse-a-genofond.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/stories/service-tree-and-heritage-varieties.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/oskeruse-a-genofond.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/stories/service-tree-and-heritage-varieties.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/oskeruse-a-genofond.html"/>
   </url>
 </urlset>
