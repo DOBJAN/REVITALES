@@ -41,8 +41,6 @@
       "@id": "https://revitales.cz/#organization",
       "name": "ReviTales",
       "url": "https://revitales.cz/",
-      "email": "dob.jan@centrum.cz",
-      "telephone": "+420605570241",
       "image": "https://revitales.cz/images/og-revitales.jpg",
       "founder": {
         "@type": "Person",
@@ -408,10 +406,27 @@
     Just write or call – we will gladly show you around and find a way for you to take part.
   </p>
   <p style="font: 700 1.3rem Georgia, serif; color: var(--green-dark); margin: 0 0 1rem;">Honza Dobrovolný</p>
-  <div class="contact-grid">
-    <div><b>E-mail</b><a href="mailto:dob.jan@centrum.cz">dob.jan@centrum.cz</a></div>
-    <div><b>Phone</b><a href="tel:+420605570241">+420 605 570 241</a></div>
+  <div class="contact-reveal">
+    <button type="button" class="btn" id="show-contact">Show contact details</button>
+    <div class="contact-grid" id="contact-data" hidden></div>
+    <noscript><p>Please enable JavaScript to see the contact details.</p></noscript>
   </div>
+  <script>
+  (function () {
+    var d = [[224, 206, 220, 245, 146, 116, 92, 15, 15, 236, 200, 183, 146, 136, 119, 25, 55, 11], [172, 144, 243, 238, 205, 40, 0, 103, 88, 188, 155, 242, 210], [162, 146, 241, 208, 221, 44, 7, 97, 81, 187, 156, 248, 197, 48, 43, 13]], s = 132;
+    function x(a, k) { var r = ''; for (var i = 0; i < a.length; i++) r += String.fromCharCode(a[i] ^ ((k + i * 29) & 255)); return r; }
+    var b = document.getElementById('show-contact');
+    b.addEventListener('click', function (e) {
+      if (!e.isTrusted) return;
+      var g = document.getElementById('contact-data');
+      [['E-mail', 'mailto:' + x(d[0], s), x(d[0], s)], ['Phone', 'tel:' + x(d[1], s + 3), x(d[2], s + 5)]].forEach(function (c) {
+        var w = document.createElement('div'), t = document.createElement('b'), a = document.createElement('a');
+        t.textContent = c[0]; a.href = c[1]; a.textContent = c[2]; w.appendChild(t); w.appendChild(a); g.appendChild(w);
+      });
+      g.hidden = false; b.remove();
+    });
+  })();
+  </script>
 </section>
 
 </main>
