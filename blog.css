@@ -10,6 +10,7 @@
 .tag-genofond { background: #b0523a; }
 .tag-byliny { background: #6e4f82; }
 .tag-domacnost { background: #2f7468; }
+.tag-jidlo { background: #9a4a26; }
 .tag-denik { background: #5e6458; }
 .grad.tag-holiny { background: linear-gradient(135deg, #1d3a25, #7a9a4a); }
 .grad.tag-jedly-les { background: radial-gradient(circle at 75% 25%, #a9c46b, transparent 55%), linear-gradient(135deg, #1d3a25, #4f7a2e); }
@@ -18,6 +19,7 @@
 .grad.tag-genofond { background: radial-gradient(circle at 75% 25%, #f0b07a, transparent 55%), linear-gradient(135deg, #6b3322, #c0573e); }
 .grad.tag-byliny { background: radial-gradient(circle at 75% 25%, #d3b4e0, transparent 55%), linear-gradient(135deg, #3c2a4a, #6e4f82); }
 .grad.tag-domacnost { background: radial-gradient(circle at 75% 25%, #a8d8c8, transparent 55%), linear-gradient(135deg, #1c3f38, #2f7468); }
+.grad.tag-jidlo { background: radial-gradient(circle at 75% 25%, #f0c49a, transparent 55%), linear-gradient(135deg, #5a2a14, #9a4a26); }
 .grad.tag-denik { background: repeating-linear-gradient(45deg, #ebe6d6 0 12px, #e3ddcc 12px 24px); }
 
 /* listing */
@@ -123,3 +125,8 @@ footer a { color: #cfe3a8; }
   .btn-ghost { margin: .6rem 0 0; }
 }
 .blog-sub { font: italic clamp(1.2rem, 2.6vw, 1.6rem) Georgia, serif; color: var(--moss); margin: -.4rem 0 1rem; }
+.table-wrap { overflow-x: auto; margin: 1.2rem 0; }
+.table-wrap table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.table-wrap th, .table-wrap td { padding: .5rem .7rem; border-bottom: 1px solid #ddd6c8; text-align: left; vertical-align: top; }
+.table-wrap thead th { background: #f3efe6; }
+.table-wrap td:first-child { font-weight: 600; }
