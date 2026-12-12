@@ -313,4 +313,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/pesticides-vs-organic.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/pesticidy-vs-bio.html"/>
   </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/ceske-ovoce-radce.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/ceske-ovoce-radce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/czech-fruit-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/ceske-ovoce-radce.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/czech-fruit-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/ceske-ovoce-radce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/czech-fruit-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/ceske-ovoce-radce.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/ceska-zelenina-radce.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/ceska-zelenina-radce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/czech-vegetable-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/ceska-zelenina-radce.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/czech-vegetable-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/ceska-zelenina-radce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/czech-vegetable-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/ceska-zelenina-radce.html"/>
+  </url>
 </urlset>
