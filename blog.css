@@ -8,12 +8,14 @@
 .tag-voda { background: #3f7fa6; }
 .tag-puda { background: #8a6a43; }
 .tag-genofond { background: #b0523a; }
+.tag-byliny { background: #6e4f82; }
 .tag-denik { background: #5e6458; }
 .grad.tag-holiny { background: linear-gradient(135deg, #1d3a25, #7a9a4a); }
 .grad.tag-jedly-les { background: radial-gradient(circle at 75% 25%, #a9c46b, transparent 55%), linear-gradient(135deg, #1d3a25, #4f7a2e); }
 .grad.tag-voda { background: radial-gradient(circle at 75% 25%, #8fc1de, transparent 55%), linear-gradient(135deg, #1f3e52, #3f7fa6); }
 .grad.tag-puda { background: radial-gradient(circle at 75% 25%, #c9a97a, transparent 55%), linear-gradient(135deg, #4a3520, #8a6a43); }
 .grad.tag-genofond { background: radial-gradient(circle at 75% 25%, #f0b07a, transparent 55%), linear-gradient(135deg, #6b3322, #c0573e); }
+.grad.tag-byliny { background: radial-gradient(circle at 75% 25%, #d3b4e0, transparent 55%), linear-gradient(135deg, #3c2a4a, #6e4f82); }
 .grad.tag-denik { background: repeating-linear-gradient(45deg, #ebe6d6 0 12px, #e3ddcc 12px 24px); }
 
 /* listing */
@@ -91,6 +93,10 @@ a.pcard:hover .thumb img { transform: scale(1.04); }
 .faq details p { margin: 0; padding: 0 1.2rem 1rem; font-size: 1.04rem; }
 .sources ol { font-size: .95rem; padding-left: 1.3rem; }
 .sources a { word-break: break-word; }
+.sources li { margin-bottom: .45rem; scroll-margin-top: 90px; }
+.sources li:target { background: #fff6d6; }
+sup.fn { font-size: .7em; line-height: 0; margin-left: 1px; }
+sup.fn a { text-decoration: none; padding: 0 1px; }
 .share { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 2.4rem 0 1.4rem; padding-top: 1.4rem; border-top: 1px solid #e3ddcc; font-size: .98rem; }
 .share a, .share button { font: inherit; font-size: .92rem; padding: .45rem 1rem; border-radius: 999px; border: 1px solid var(--green); background: none; color: var(--green); text-decoration: none; cursor: pointer; }
 .share a:hover, .share button:hover { background: var(--green); color: #fff; }
