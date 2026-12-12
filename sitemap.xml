@@ -285,4 +285,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/medicinal-mushrooms-czechia.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/lecive-houby-ceska.html"/>
   </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/prirodni-domacnost-bez-chemie.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/prirodni-domacnost-bez-chemie.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/natural-home-without-chemicals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/prirodni-domacnost-bez-chemie.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/natural-home-without-chemicals.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/prirodni-domacnost-bez-chemie.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/natural-home-without-chemicals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/prirodni-domacnost-bez-chemie.html"/>
+  </url>
 </urlset>

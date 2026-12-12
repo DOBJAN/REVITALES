@@ -9,6 +9,7 @@
 .tag-puda { background: #8a6a43; }
 .tag-genofond { background: #b0523a; }
 .tag-byliny { background: #6e4f82; }
+.tag-domacnost { background: #2f7468; }
 .tag-denik { background: #5e6458; }
 .grad.tag-holiny { background: linear-gradient(135deg, #1d3a25, #7a9a4a); }
 .grad.tag-jedly-les { background: radial-gradient(circle at 75% 25%, #a9c46b, transparent 55%), linear-gradient(135deg, #1d3a25, #4f7a2e); }
@@ -16,6 +17,7 @@
 .grad.tag-puda { background: radial-gradient(circle at 75% 25%, #c9a97a, transparent 55%), linear-gradient(135deg, #4a3520, #8a6a43); }
 .grad.tag-genofond { background: radial-gradient(circle at 75% 25%, #f0b07a, transparent 55%), linear-gradient(135deg, #6b3322, #c0573e); }
 .grad.tag-byliny { background: radial-gradient(circle at 75% 25%, #d3b4e0, transparent 55%), linear-gradient(135deg, #3c2a4a, #6e4f82); }
+.grad.tag-domacnost { background: radial-gradient(circle at 75% 25%, #a8d8c8, transparent 55%), linear-gradient(135deg, #1c3f38, #2f7468); }
 .grad.tag-denik { background: repeating-linear-gradient(45deg, #ebe6d6 0 12px, #e3ddcc 12px 24px); }
 
 /* listing */
