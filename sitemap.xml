@@ -341,4 +341,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/czech-vegetable-guide.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/ceska-zelenina-radce.html"/>
   </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/ceske-koreni-pestovani.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/ceske-koreni-pestovani.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/czech-herbs-and-spices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/ceske-koreni-pestovani.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/czech-herbs-and-spices.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/ceske-koreni-pestovani.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/czech-herbs-and-spices.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/ceske-koreni-pestovani.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/svetove-koreni-v-cesku.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/svetove-koreni-v-cesku.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/world-spices-in-czechia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/svetove-koreni-v-cesku.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/world-spices-in-czechia.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/svetove-koreni-v-cesku.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/world-spices-in-czechia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/svetove-koreni-v-cesku.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/vytrvala-zelenina.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/vytrvala-zelenina.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/perennial-vegetables.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/vytrvala-zelenina.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/perennial-vegetables.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/vytrvala-zelenina.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/perennial-vegetables.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/vytrvala-zelenina.html"/>
+  </url>
 </urlset>
