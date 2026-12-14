@@ -453,4 +453,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/tree-needles-and-leaves.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/jehlici-a-listy-stromu.html"/>
   </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/esencialni-oleje-ceske-byliny.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/esencialni-oleje-ceske-byliny.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/essential-oils-czech-plants.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/esencialni-oleje-ceske-byliny.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/essential-oils-czech-plants.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/esencialni-oleje-ceske-byliny.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/essential-oils-czech-plants.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/esencialni-oleje-ceske-byliny.html"/>
+  </url>
 </urlset>
