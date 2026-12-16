@@ -481,4 +481,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/home-grown-supplements.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/doplnky-stravy-z-ceske-zahrady.html"/>
   </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/ceske-orechy.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/ceske-orechy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/czech-nuts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/ceske-orechy.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/czech-nuts.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/ceske-orechy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/czech-nuts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/ceske-orechy.html"/>
+  </url>
 </urlset>
