@@ -495,4 +495,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/czech-nuts.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/ceske-orechy.html"/>
   </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/zasadite-potraviny.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/zasadite-potraviny.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/alkaline-foods.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/zasadite-potraviny.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/alkaline-foods.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/zasadite-potraviny.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/alkaline-foods.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/zasadite-potraviny.html"/>
+  </url>
 </urlset>
