@@ -509,4 +509,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/alkaline-foods.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/zasadite-potraviny.html"/>
   </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/pestovani-zeleniny.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/pestovani-zeleniny.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/growing-vegetables.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/pestovani-zeleniny.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/growing-vegetables.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/pestovani-zeleniny.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/growing-vegetables.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/pestovani-zeleniny.html"/>
+  </url>
 </urlset>
