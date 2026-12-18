@@ -537,4 +537,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/growing-tricks.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/pestitelske-vychytavky.html"/>
   </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/zahrada-pro-opylovace.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/zahrada-pro-opylovace.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/pollinator-garden.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/zahrada-pro-opylovace.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/pollinator-garden.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/zahrada-pro-opylovace.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/pollinator-garden.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/zahrada-pro-opylovace.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/uskladneni-urody.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/uskladneni-urody.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/storing-the-harvest.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/uskladneni-urody.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/storing-the-harvest.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/uskladneni-urody.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/storing-the-harvest.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/uskladneni-urody.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/domaci-fermentace.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/domaci-fermentace.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/home-fermentation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/domaci-fermentace.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/home-fermentation.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/domaci-fermentace.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/home-fermentation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/domaci-fermentace.html"/>
+  </url>
 </urlset>
