@@ -523,4 +523,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/growing-vegetables.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/pestovani-zeleniny.html"/>
   </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/pestitelske-vychytavky.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/pestitelske-vychytavky.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/growing-tricks.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/pestitelske-vychytavky.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/growing-tricks.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/pestitelske-vychytavky.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/growing-tricks.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/pestitelske-vychytavky.html"/>
+  </url>
 </urlset>
