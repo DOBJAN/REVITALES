@@ -591,4 +591,32 @@
   <url><loc>https://revitales.cz/en/tales/sustainable-household-products.html</loc><lastmod>2026-12-19</lastmod><xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/udrzitelne-vyrobky-do-domacnosti.html"/><xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/sustainable-household-products.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/udrzitelne-vyrobky-do-domacnosti.html"/></url>
   <url><loc>https://revitales.cz/pribehy/cesti-prukopnici-permakultury.html</loc><lastmod>2026-12-19</lastmod><xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/cesti-prukopnici-permakultury.html"/><xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/czech-permaculture-pioneers.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/cesti-prukopnici-permakultury.html"/></url>
   <url><loc>https://revitales.cz/en/tales/czech-permaculture-pioneers.html</loc><lastmod>2026-12-19</lastmod><xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/cesti-prukopnici-permakultury.html"/><xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/czech-permaculture-pioneers.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/cesti-prukopnici-permakultury.html"/></url>
+  <url>
+    <loc>https://revitales.cz/pribehy/prirodni-bydleni-slamene-domy-earthship.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/prirodni-bydleni-slamene-domy-earthship.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/natural-building-straw-bale-earthship.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/prirodni-bydleni-slamene-domy-earthship.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/natural-building-straw-bale-earthship.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/prirodni-bydleni-slamene-domy-earthship.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/natural-building-straw-bale-earthship.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/prirodni-bydleni-slamene-domy-earthship.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/prirodni-ploty.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/prirodni-ploty.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/natural-fences.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/prirodni-ploty.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/natural-fences.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/prirodni-ploty.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/natural-fences.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/prirodni-ploty.html"/>
+  </url>
 </urlset>
