@@ -647,4 +647,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/natural-baths.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/prirodni-koupele.html"/>
   </url>
+  <url>
+    <loc>https://revitales.cz/pribehy/prirodni-masti.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/prirodni-masti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/natural-ointments.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/prirodni-masti.html"/>
+  </url>
+  <url>
+    <loc>https://revitales.cz/en/tales/natural-ointments.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://revitales.cz/pribehy/prirodni-masti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://revitales.cz/en/tales/natural-ointments.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://revitales.cz/pribehy/prirodni-masti.html"/>
+  </url>
 </urlset>
